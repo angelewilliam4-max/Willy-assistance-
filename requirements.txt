@@ -1,0 +1,2 @@
+livekit-agents[deepgram,google,cartesia,silero]>=1.0
+python-dotenv
